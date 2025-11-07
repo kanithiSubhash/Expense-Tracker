@@ -1,0 +1,67 @@
+body{
+    font-family: "Comfortaa", sans-serif;
+}
+.parent{
+    position: relative;
+    /* queue example */
+    height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    /* align center means vertically center */
+}
+.solid-circle{
+    height: 750px;
+    width: 750px;
+    background-color: #476EF7;
+    border-radius: 50%;
+    position: absolute; /* one layer becomes two layers */
+    right: -375px;
+    top: -120px;
+    z-index: 1;
+}
+.header-home{
+    display: flex;
+    justify-content: space-between;
+    position: absolute;  
+    /* so when i kept absolute the size beomes the size of the two buttonsm */
+    z-index: 2;
+    /* so if z index 2 ayithe idhi zindex 1 kanna oka layer mundhuku vuntadhi dheni z index value ekkuva vunte adhi front ki kanapadathadhi user ki */
+    width: 100%;
+    top: 10px;
+    padding: 0px 25px;
+}
+#click-here-button{
+    background-color: white;
+    color: #476EF7;
+    font-size: large;
+    font-weight: 600;
+    box-shadow: 4px 4px 1px rgba(0, 0, 0, 0.50);
+                /*x-axis y-axis spread
+                  4px      4px    4px*/
+}
+.main-content{
+    margin-left: 30px;
+}
+#Name{
+    color: #0f41f7;
+    font-size: 100px;
+}
+.form-floating{
+    box-shadow: 4px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 8px;
+}
+#login-btn{
+    background-color: #0f41f7;
+    color: white;
+    padding: 5px 25px;
+}
+@media only screen and (max-width: 768px) {
+   .solid-circle{
+       width: 300px;
+       height: 300px;
+       position: absolute;
+       right: -100px;
+       top: -175px;
+   }
+}

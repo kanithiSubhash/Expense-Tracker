@@ -1,0 +1,111 @@
+body{
+    font-family: "Comfortaa", sans-serif;
+}
+header{
+    background-color: #0f41f7;
+    color: white;
+    padding: 25px;
+    font-size: x-large;
+}
+.input-form{
+    display: flex;
+    border: 1px black solid;
+    align-items:center;
+    justify-content: space-around;
+    width: 95%;
+    margin: auto;
+    border-radius: 8px;
+    box-shadow: 0px 0px 4px #0f41f7 ;
+    margin-top: 15px;
+    padding: 25px 0px;
+}
+#add-button{
+    background-color: #0f41f7;
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    color: white;
+    font-size: x-large;
+    font-weight: 600;
+    margin-top: 8px;
+    top: 20px;
+}
+.inputs{
+    width: 30%;
+}
+.cards{
+    justify-content: space-between;
+    display: flex;
+    width: 95%;
+    margin: auto;
+}
+.card{
+    background-color: #0f41f7;
+    border: 0px;
+    height: 150px;
+    width: 18rem;
+}
+.card-body{
+    color: white;
+}
+.transaction-table{
+    border: 1px black solid;
+    width: 95%;
+    margin: 30px auto 0 auto ;
+    border-radius: 8px;
+    overflow: hidden;
+    font-weight:bolder;
+    box-shadow: 0px 4px 4px rgba(0, 0, 0, 0.50);
+    padding: 0px;
+}
+#table-head{
+    background-color: #0f41f7;
+    
+}
+#table-head th{
+    padding: 15px 10px;
+    color: white;
+}
+@media only screen and (max-width: 768px){
+    .input-form{
+    display: flex;
+    flex-direction: column;
+    /* border: 1px black solid; */
+    align-items:center;  
+    gap: 25px;
+}
+    .inputs{
+    width: 75%;
+}
+    #add-button{
+        width: 75%;
+        border-radius: 8px;
+    }
+    .cards{
+        flex-wrap: wrap;
+        display: flex;
+        /* align-items: center;  */
+        /* this is for vertical arrangement */
+        justify-content: space-evenly;
+        /* this is for horizontal arrangement */
+          width: 95%;
+          gap: 15px;
+    .card{
+        border: 0px;
+        height: 150px;
+        width: 150px;
+    }
+    .card-title{
+        font-size: 20px;
+    }
+    img{
+        width: 25px;
+        height: 25px;
+    }
+    #totalIncomeimg{
+        display: block;
+    }
+        #totalIncomeimg2{
+        display: block;
+    }
+}
